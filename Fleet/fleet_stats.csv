@@ -1,0 +1,17 @@
+as_of,measure,value,unit,basis,source_id,label
+2019-09,US+Canada Type C/D fleet,606000,buses,"company, citing registration data",T2-10K-FY19,reported fact
+2019-09,average age,11.2,years,company,T2-10K-FY19,reported fact
+2019-09,in service 15+ years,179000,buses (over),company,T2-10K-FY19,reported fact
+2021-10,in service 15+ years,175000,buses (over),company,T2-10K-FY21,reported fact
+2023-09,in service 15+ years,146000,buses (over),company,T2-10K-FY23,reported fact
+2025-09,in service 15+ years,145000,buses (over),company,T2-10K-FY25,reported fact
+2025-09,US+Canada Type C/D fleet,552000,buses,"company, citing S&P Global Mobility VIO to Sept 2025",T2-DECK-DEC25,reported fact
+2025-09,average age,11.0,years,company,T2-DECK-DEC25,reported fact
+2025-09,over 10 years old,250000,buses,company,T2-DECK-DEC25,reported fact
+2026-10,in service 15+ years,145000,buses (over),company,T2-10K-FY26,reported fact
+2026-12,share older than 10 years,47,percent,CEO on call,T2-CALL-FY26Q4-A,reported fact
+2026-12,"North American school bus fleet, all types",525546,buses,"School Bus Fleet estimate (72% C, 20% A, 8% D)",T2-SBF-SALES26,reported fact
+2023-06,Kentucky school buses,9175,buses,KDE 2022-23 statistics,T2-KY-STATS,reported fact
+2023-06,Kentucky school bus routes,7215,routes,KDE 2022-23 statistics,T2-KY-STATS,reported fact
+2026-09,school bus driver employment vs 2019,-15.0,percent,EPI analysis of CPS data,T2-EPI-2026,reported fact (search extract)
+2024-06,share of K-12 students riding a school bus,50,percent,"School Bus Fleet Fact Book, 2023-24",T2-SBF-RIDERSHIP,reported fact (search extract)

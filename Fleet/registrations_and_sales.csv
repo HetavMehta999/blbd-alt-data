@@ -1,0 +1,12 @@
+fy,polk_registrations_CD,polk_basis,sbf_sales_C,sbf_sales_D,sbf_sales_A,blbd_school_units_CD,blbd_gsa_units,blbd_export_units,blbd_commercial_units,school_basis,source_polk,source_sbf,source_blbd
+2016,,,,,,,,,,,,,
+2017,,,,,,,,,,,,,
+2018,34100,"derived: FY19 33,800 is 0.9% below FY18",,,,,,,,,T2-10K-FY19,,
+2019,33800,10-K projection for the fiscal year,31876,3727,9718,10588,236,27,166,10-K count,T2-10K-FY19,T2-SBF-SALES26,T2-10K-FY19
+2020,28500,"derived: FY21 27,800 is 2.5% below FY20",25980,3024,7200,,,,,,T2-10K-FY21,T2-SBF-SALES26,
+2021,27800,10-K projection for the fiscal year,22845,1494,5386,6348,166,9,156,10-K count,T2-10K-FY21,T2-SBF-SALES26,T2-10K-FY21
+2022,23900,"derived: FY23 29,000 is 21.3% above FY22",30656,2707,7193,,,,,,T2-10K-FY23,T2-SBF-SALES26,
+2023,29000,10-K projection for the fiscal year,28076,2725,10412,8410,27,16,61,10-K count,T2-10K-FY23,T2-SBF-SALES26,T2-10K-FY23
+2024,23700,"derived: FY25 31,000 is 30.8% above FY24",28236,3153,8808,,,,,,T2-10K-FY25,T2-SBF-SALES26,
+2025,31000,10-K projection for the fiscal year,30287,2305,8449,9025,384,,,10-K count (GSA and export together 4% of units),T2-10K-FY25,T2-SBF-SALES26,T2-10K-FY25
+2026,30000,10-K projection for the fiscal year,31037,2307,10317,8995,332,,,"derived: legacy 9,327 less 332 GSA",T2-10K-FY26,T2-SBF-SALES26,T2-10K-FY26

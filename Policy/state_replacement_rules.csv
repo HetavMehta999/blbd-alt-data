@@ -1,0 +1,24 @@
+state,years,rule_type,instrument,as_of,note,source_id,confidence
+WA,13,"state depreciation (funding) life, Type C/D",rule,to Aug 2025,Type A 8 years,T2-WA-ESSB6260,high
+WA,15,"state depreciation (funding) life, Type C/D","statute (ESSB 6260, 2026)",from Sept 2025 payments,Type A 10 years. Districts may also forgo replacement and move the money (SB 5922),T2-WA-ESSB6260,high
+KY,14,"state guidance quoted by a district: 10 years on routes, 14 to remove",guidance,2026-03,as stated by a transportation director; not read in regulation,T2-KY-CAVERNA,low
+NC,20,"eligibility for state-funded replacement: 20 years or 250,000 miles",statute,2013 budget,"300,000 miles if under 15 years",T2-NC-RULE,medium (search extract)
+TX,,three-point belts on every bus; compliance not required before 1 Sep 2029,"statute (SB 546, 2025)",2025-09,unfunded; a board can vote that its budget does not allow it,T2-TX-SB546,medium (search extract)
+GA,10,expected life (2018 legislative survey),rule,2018,,T2-NM-LESC,medium
+ME,10,expected life (2018 legislative survey),rule,2018,,T2-NM-LESC,medium
+PA,11,expected life (2018 legislative survey),statute,2018,,T2-NM-LESC,medium
+IN,12,expected life (2018 legislative survey),statute,2018,,T2-NM-LESC,medium
+NM,12,funded replacement cycle; 20-year maximum in rule,statute,2018,,T2-NM-LESC,medium
+CT,12,expected life (2018 legislative survey),statute,2018,,T2-NM-LESC,medium
+WV,12,expected life (2018 legislative survey),statute,2018,,T2-NM-LESC,medium
+WY,12,expected life (2018 legislative survey),rule,2018,,T2-NM-LESC,medium
+DE,14,expected life (2018 legislative survey),rule,2018,,T2-NM-LESC,medium
+NJ,15,expected life (2018 legislative survey),statute,2018,"later extended to 20 years for some buses (2023, search extract)",T2-NM-LESC,medium
+OH,15,expected life (2018 legislative survey),rule,2018,,T2-NM-LESC,medium
+SC,15,expected life (2018 legislative survey),statute,2018,state-owned fleet,T2-NM-LESC,medium
+VA,15,expected life (2018 legislative survey),statute,2018,,T2-NM-LESC,medium
+TN,18,expected life (2018 legislative survey),statute/rule,2018,,T2-NM-LESC,medium
+AR,20,expected life (2018 legislative survey),rule,2018,,T2-NM-LESC,medium
+CO,20,maximum age,rule,2018,,T2-NM-LESC,medium
+KS,20,maximum age,rule,2018,,T2-NM-LESC,medium
+LA,25,maximum age,rule,2018,,T2-NM-LESC,medium

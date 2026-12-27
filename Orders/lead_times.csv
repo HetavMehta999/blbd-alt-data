@@ -1,0 +1,22 @@
+obs_id,state,obs_date,party,oem,category,lead_low_days,lead_high_days,basis,wording,source_id,confidence
+LT01,WA,2023-08-07,Bryson Sales & Service,Blue Bird,Type C 71-pass diesel/gas/propane,150,210,dealer quote in state price quote,150-210 (from purchase order),T2-WA-BB23,high
+LT02,WA,2023-08-08,Schetky NW Sales,Thomas,Type C 71-pass diesel,210,240,dealer quote in state price quote,210-240 DAYS ARO,T2-WA-TBB23,high
+LT03,WA,2023-08-15,RWC Group,IC,Type C 71-pass diesel,180,180,dealer quote in state price quote,180 Days (form undated; 2023-24 quote cycle),T2-WA-IC23,medium
+LT04,WA,2025-08-06,Bryson Sales & Service,Blue Bird,Type C 71-pass diesel/gas/propane,150,210,dealer quote in state price quote,150-210,T2-WA-BB25,high
+LT05,WA,2025-08-04,RWC Group,IC,Type C 71-pass diesel,183,243,dealer quote in state price quote,6-8 mos (gas 9-12 mos),T2-WA-IC25,high
+LT06,WA,2025-08-01,Schetky NW Sales,Thomas,Type C 71-pass diesel/gas,240,260,dealer quote in state price quote,240-260,T2-WA-TBB25,high
+LT07,WA,2026-08-03,Bryson Sales & Service,Blue Bird,Type C 71-pass diesel/gas/propane,150,210,dealer quote in state price quote,150-210,T2-WA-BB26,high
+LT08,WA,2026-07-31,RWC Group,IC,Type C 71-pass diesel,183,243,dealer quote in state price quote,6-8 months (gas 9-12 months),T2-WA-IC26,high
+LT09,WA,2026-07-31,Schetky NW Sales,Thomas,Type C 71-pass diesel/gas,240,260,dealer quote in state price quote,240-260,T2-WA-TBB26,high
+LT10,KY,2025-11-21,Central States Bus,Blue Bird,Type C,180,180,lead time printed in state purchasing guide,"Type A 270 days, Type C 180 days, Type D 330 days (2026 guide)",T2-KY-G26,medium
+LT11,KY,2025-11-21,Bluegrass / Boyd,IC and Thomas,all,270,270,lead time printed in state purchasing guide,270 days (2026 guide; text layer garbled),T2-KY-G26,low
+LT12,KY,2026-11-20,Central States Bus,Blue Bird,Type C,180,180,lead time printed in state purchasing guide,Type C 180 days (2027 guide),T2-KY-G27BB,medium
+LT13,KY,2026-11-20,Bluegrass,IC,all,270,270,lead time printed in state purchasing guide,Current lead times for bus completion is 270 days (2027 guide),T2-KY-G27IC,medium
+LT14,FL,2021-01-01,FDOE contract ITB 2020-16,all three,all,240,240,contract requirement,delivery required 240 days from approved purchase order,T2-FL-ITB2016,high
+LT15,KY,2026-02-12,Madison County staff,prior orders,Type C,365,456,"experienced, as reported by buyer",waited up to 15 months for prior deliveries,T2-KY-MADISON,low
+LT16,KY,2026-02-12,Bluegrass International rep,IC,Type C 72-pass,30,240,dealer promise to buyer,slots billed in June; delivery in weeks or months rather than more than a year,T2-KY-MADISON,low
+LT17,KY,2026-03-12,Caverna superintendent,not stated,Type C,365,365,buyer expectation,a bus once ordered would still take around a year,T2-KY-CAVERNA,medium
+LT18,KY,2026-06-05,LaRue County Schools,not stated,Type C,600,730,"experienced, as reported by buyer",recent purchases have taken nearly two years,T2-KY-LARUE,medium
+LT19,KY,2026-06-05,LaRue County Schools,not stated,Type C,183,183,buyer expectation,traditionally about six months; expected to return to around six months,T2-KY-LARUE,medium
+LT20,WA,2025-12-03,Spokane Public Schools,not stated,149 diesel buses,,290,approval to planned first service (right-censored at school start),approved 3 Dec 2025; new fleet in service fall 2026,T2-WA-SPOKANE,medium
+LT21,n/a,2026-03-01,unnamed district bid tab,Blue Bird / IC / Thomas,Type C 77-pass lease,,,bid requirement: delivery by 31 Jul 2026,Blue Bird yes; IC yes; Thomas no (only 2025 model year 65-passenger available),T2-BIDTAB-1417,medium

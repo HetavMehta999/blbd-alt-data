@@ -1,0 +1,10 @@
+event_id,state,date,buyer,list_basis,bb_list_usd,low_rival_list_usd,bb_gap_vs_low_rival_pct,winner,qty_total,qty_blue_bird,incumbent,note,source_ids
+AW-1,KY,2026-02-12,Madison County,"KY 2026 guide, Type C 72-pass 220 hp Allison 2500",152240,143246,6.28,IC 9 conventional; Blue Bird 2 special-needs,11,2,not stated,Blue Bird 3.3% above IC and 6.3% above Thomas on list. Stated criterion was delivery time and service,T2-KY-MADISON; Bids/kentucky_2026_vs_2027.csv
+AW-2,AR,2026-04-20,Bentonville,"AR 2026 state contract, Type C 47-pass",142235,127305,11.73,IC,18,0,not stated,Median gap across six Type C sizes is 11.0%,T2-AR-BENTONVILLE; T2-AR-CONTRACT26
+AW-3,AR,2025-02-24,Arkadelphia,"AR 2025 state contract, Type C median",,,7.54,IC,3,0,not stated,Gap is the median for AR 2025 diesel Type C,T2-AR-ARKADELPHIA; Bids/state_bid_prices.csv
+AW-4,IA,2025-07-01,Linn-Mar,"district bid, 59-pass lift diesel",155028,158899,-2.44,IC,,0,not stated,Blue Bird was the lower bid and lost; district cited service,Bids/state_bid_prices.csv (IA 2025-26)
+AW-5,n/a,2026-03-01,unnamed district,"three-bidder lease bid, Type C 77-pass",146410,148167,-1.19,not shown,,,not stated,Blue Bird lowest; Thomas could not deliver by 31 Jul 2026,T2-BIDTAB-1417
+AW-6,WA,2025-12-03,Spokane,"WA 2025-26 state quote, Type C 71-pass diesel",190106,166624,14.09,not stated,149,,contractor fleet (Zum),State reimburses at the low quote; maker not reported,T2-WA-SPOKANE; T2-WA-Q2526
+AW-7,OH,2026-05-20,North Canton,"ESC bid, 65-pass propane",,,,Blue Bird,4,4,not stated,No rival offers propane,T2-OH-NCANTON
+AW-8,OH,2026-02-23,Benjamin Logan,"not stated, 78-pass",,,,IC,2,0,not stated,Price gap not observed,T2-OH-BENLOGAN
+AW-9,OH,2026-05-18,Norton,"OSC bid of 3 Nov 2025, Type D 78-pass",,,,Blue Bird,1,1,not stated,Price gap not observed,T2-OH-NORTON
